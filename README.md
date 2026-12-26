@@ -4,7 +4,25 @@ Yay fiziğiyle çalışan web bileşenleri ve etkileşim efektleri. Bütün hare
 
 Canlı site: https://mehmttth.github.io/kivam/
 
-## Çalıştırma
+## İçindekiler
+
+- **14 bileşen:** [Düğme](https://mehmttth.github.io/kivam/site/#/dugme), [Basılı tut](https://mehmttth.github.io/kivam/site/#/basili-tut), [Anahtar](https://mehmttth.github.io/kivam/site/#/anahtar), [Bölmeli seçim](https://mehmttth.github.io/kivam/site/#/bolmeli-secim), [İp kaydırıcı](https://mehmttth.github.io/kivam/site/#/ip-kaydirici), [Sayaç](https://mehmttth.github.io/kivam/site/#/sayac), [Pencere](https://mehmttth.github.io/kivam/site/#/pencere), [Bildirim](https://mehmttth.github.io/kivam/site/#/bildirim), [Akordeon](https://mehmttth.github.io/kivam/site/#/akordeon), [Menü](https://mehmttth.github.io/kivam/site/#/menu), [İpucu](https://mehmttth.github.io/kivam/site/#/ipucu), [Deste](https://mehmttth.github.io/kivam/site/#/deste), [Sıralı liste](https://mehmttth.github.io/kivam/site/#/sirala), [Çek ipi](https://mehmttth.github.io/kivam/site/#/cek-ipi)
+- **6 efekt:** [Ezilen yazı](https://mehmttth.github.io/kivam/site/#/ezilen-yazi), [Dönüşen yazı](https://mehmttth.github.io/kivam/site/#/donusen-yazi), [Mıknatıs](https://mehmttth.github.io/kivam/site/#/miknatis), [Esnek kenar](https://mehmttth.github.io/kivam/site/#/esnek-kenar), [Belirme](https://mehmttth.github.io/kivam/site/#/belirme), [Dökül](https://mehmttth.github.io/kivam/site/#/dokul)
+
+## Kullanım
+
+`kutuphane/dist/` içindeki iki dosyayı projene kopyala:
+
+```html
+<link rel="stylesheet" href="/kivam/kivam.min.css">
+<script type="module" src="/kivam/kivam.min.js"></script>
+
+<kv-button><button type="button">Merhaba</button></kv-button>
+```
+
+Bütün sayfanın kıvamını değiştirmek için `<html data-kivam="jole">` yaz. Değerler: `akide`, `lokum`, `jole`, `bal`. React ve paket kurulumu [Kurulum](https://mehmttth.github.io/kivam/site/#/kurulum) sayfasında.
+
+## Dokümantasyonu yerelde çalıştırma
 
 ```powershell
 npm start
