@@ -2,6 +2,8 @@
 
 Yay fiziğiyle çalışan web bileşenleri ve etkileşim efektleri. Bütün hareketler tek bir yaydan çıkar; dört hazır kıvam (akide, lokum, jöle, bal) kütüphanenin tamamının karakterini birden değiştirir.
 
+Canlı site: https://mehmttth.github.io/kivam/
+
 ## Çalıştırma
 
 ```powershell
