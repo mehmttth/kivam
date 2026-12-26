@@ -1,0 +1,5 @@
+/* Kıvam stilleri. Tek dosya istersen: dist/kivam.min.css */
+@import url("./stiller/malzemeler.css");
+@import url("./stiller/temel.css");
+@import url("./stiller/bilesenler.css");
+@import url("./stiller/efektler.css");

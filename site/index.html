@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr" data-kivam="lokum" data-palet="lokum">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kıvam</title>
+  <meta name="description" content="Yay fiziğiyle çalışan web bileşenleri ve etkileşim efektleri.">
+  <link rel="icon" href="simge.svg">
+  <link rel="preload" href="yazi/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Site kütüphaneyi, senin projende olacağı gibi paket adıyla alır. -->
+  <script type="importmap">{ "imports": { "kivam": "../kutuphane/index.js" } }</script>
+  <link rel="modulepreload" href="../kutuphane/index.js">
+  <link rel="stylesheet" href="../kutuphane/kivam.css">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    // Kayıtlı tercih ilk çizimden önce uygulanır, yoksa sayfa bir an yanlış renkte görünür.
+    try {
+      const t = JSON.parse(localStorage.getItem('kivam') || '{}');
+      const k = document.documentElement;
+      if (['akide', 'lokum', 'jole', 'bal'].includes(t.kivam)) k.dataset.kivam = k.dataset.palet = t.kivam;
+      k.dataset.tema = t.tema || (matchMedia('(prefers-color-scheme: dark)').matches ? 'gece' : 'gunduz');
+      if (t.azalt) k.dataset.motion = 'reduce';
+    } catch { document.documentElement.dataset.tema = 'gunduz'; }
+  </script>
+  <script type="module" src="js/uygulama.js"></script>
+</head>
+<body>
+  <a class="gec" href="#icerik">İçeriğe geç</a>
+  <header class="ust-cubuk">
+    <a class="logo" href="#/">Kıvam</a>
+    <nav aria-label="Ana menü">
+      <a href="#/dugme" data-bolum="parca">Bileşenler</a>
+      <a href="#/hareket" data-bolum="hareket">Hareket</a>
+      <a href="#/kurulum" data-bolum="kurulum">Kurulum</a>
+    </nav>
+    <button type="button" class="menu-ac" data-kv-open="gezinme">Menü</button>
+    <kv-cord id="gece-ipi" length="58">
+      <button type="button" aria-label="Gece görünümü" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"/></svg>
+      </button>
+    </kv-cord>
+  </header>
+
+  <main id="icerik" tabindex="-1"></main>
+
+  <div class="tezgah">
+    <kv-segment id="malzeme" aria-label="Kıvam">
+      <label><input type="radio" name="kivam" value="akide">Akide</label>
+      <label><input type="radio" name="kivam" value="lokum">Lokum</label>
+      <label><input type="radio" name="kivam" value="jole">Jöle</label>
+      <label><input type="radio" name="kivam" value="bal">Bal</label>
+    </kv-segment>
+  </div>
+
+  <kv-sheet id="gezinme">
+    <dialog aria-label="Menü"><nav class="gezinme-liste" aria-label="Bütün sayfalar"></nav></dialog>
+  </kv-sheet>
+  <noscript><p class="betik-yok">Bu sayfa bileşenleri canlı çalıştırır, bunun için JavaScript gerekir.</p></noscript>
+</body>
+</html>

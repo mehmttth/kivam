@@ -1,0 +1,18 @@
+{
+  "name": "kivam",
+  "version": "0.1.0",
+  "description": "Yay fiziğiyle çalışan web bileşenleri ve etkileşim efektleri",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./css": "./kivam.css",
+    "./react": { "types": "./react.d.ts" },
+    "./bilesenler/*": "./bilesenler/*",
+    "./efektler/*": "./efektler/*",
+    "./stiller/*": "./stiller/*",
+    "./dist/*": "./dist/*"
+  },
+  "sideEffects": true
+}
