@@ -49,3 +49,7 @@ npm test
 ## Yazı tipleri
 
 Sitede Anybody, Onest ve Spline Sans Mono kullanılır (SIL Open Font License, metinleri `site/yazi/` içinde). Kütüphane yazı tipi getirmez, projenin yazı tipini kullanır.
+
+## Lisans
+
+Kod MIT lisanslıdır, metni [LICENSE](LICENSE) dosyasında. `site/yazi/` içindeki yazı tipleri kendi lisanslarıyla (SIL OFL) gelir.

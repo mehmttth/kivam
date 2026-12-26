@@ -2,6 +2,7 @@
   "name": "kivam",
   "version": "0.1.0",
   "description": "Yay fiziğiyle çalışan web bileşenleri ve etkileşim efektleri",
+  "license": "MIT",
   "type": "module",
   "main": "./index.js",
   "types": "./index.d.ts",

@@ -1,6 +1,7 @@
 {
   "name": "kivam-calisma-alani",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node araclar/sunucu.mjs",
